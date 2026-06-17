@@ -1,0 +1,17 @@
+{
+  "name": "verde-ai",
+  "version": "1.0.0",
+  "description": "VerdeAI - Premium AI Carbon Mitigation & Sustainability Platform",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  },
+  "keywords": [
+    "sustainability",
+    "carbon",
+    "ai",
+    "mitigation"
+  ],
+  "author": "VerdeAI Technologies",
+  "license": "MIT"
+}

@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VerdeAI — Premium AI Carbon Mitigation & Sustainability Platform</title>
+  <meta name="description" content="Understand, track, and reduce your carbon footprint with premium artificial intelligence sustainability coaching. Real-time metrics and dynamic eco-challenges.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient blur lights in background -->
+  <div class="ambient-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header>
+    <nav class="navbar">
+      <a href="#" class="brand" id="logo-link">
+        <div class="brand-logo">
+          <!-- Leaf / Growth SVG Icon -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17 8C8 10 4 19 4 19S8 16 12 15C16 14 20 12 20 8C20 4 17 3 17 3S16 6 17 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 19L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">Verde<span>AI</span></div>
+      </a>
+
+      <ul class="nav-links">
+        <li><span class="nav-link active" data-target="home-section">Home</span></li>
+        <li><span class="nav-link" data-target="estimator-section">Carbon Estimator</span></li>
+        <li><span class="nav-link" data-target="dashboard-section">Carbon Hub</span></li>
+        <li><span class="nav-link" data-target="climatetwin-section">AI Climate Twin</span></li>
+        <li><span class="nav-link" data-target="assistant-section">Eco Assistant</span></li>
+      </ul>
+
+      <div class="nav-cta">
+        <button class="btn btn-secondary nav-action-btn" data-target="estimator-section">Start Tracking</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN APP WRAPPER -->
+  <main>
+
+    <!-- SECTION 1: HOME / LANDING VIEW -->
+    <section id="home-section" class="section-view active">
+      <div class="hero-container">
+        <div class="hero-content animate-fade-in-up">
+          <div class="badge-tag">
+            <span class="badge-dot"></span>
+            VerdeAI Intelligence Core v2.4
+          </div>
+          <h1 class="hero-title">AI-powered choices for a sustainable tomorrow</h1>
+          <p class="hero-description">
+            VerdeAI uses custom machine learning models to analyze your daily habits, calculate your micro-emissions footprint, and build personalized carbon reduction playbooks.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="hero-btn-primary" data-target="estimator-section">
+              Calculate Footprint
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <button class="btn btn-secondary" id="hero-btn-secondary" data-target="dashboard-section">
+              Explore Dashboard
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-fade-in-up delay-1">
+          <div class="visual-wrapper">
+            <img src="assets/eco_hero_visual.png" alt="VerdeAI Nature Visual" class="visual-image">
+          </div>
+          <!-- Premium Floating Insights Card -->
+          <div class="hero-floating-card glass-panel">
+            <div class="floating-card-header">
+              <div class="floating-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                </svg>
+              </div>
+              <span style="font-size: 0.8rem; font-weight: 600; color: var(--sage-light);">LIVE ECO-INSIGHT</span>
+            </div>
+            <div class="floating-card-body">
+              <h4 id="eco-insight-val">-2.4kg CO₂</h4>
+              <p id="eco-insight-desc">Saved today by commuting via electric rail instead of gas vehicle.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features Cards Grid -->
+      <div class="features-grid animate-fade-in-up delay-2">
+        <!-- Feature 1 -->
+        <div class="feature-card glass-panel" data-target="estimator-section">
+          <div class="feature-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="9" y1="9" x2="15" y2="9"/>
+              <line x1="9" y1="13" x2="15" y2="13"/>
+              <line x1="9" y1="17" x2="15" y2="17"/>
+            </svg>
+          </div>
+          <h3>AI Footprint Calculator</h3>
+          <p>Complete a tailored 3-step audit of your transport, energy grid, and culinary habits. Get localized carbon math.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card glass-panel" data-target="dashboard-section">
+          <div class="feature-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="9" y1="21" x2="9" y2="9"/>
+            </svg>
+          </div>
+          <h3>Interactive Carbon Hub</h3>
+          <p>Gamified habits tracking. Commit to carbon-saving actions, watch metrics adjust in real-time, and trace predictions.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card glass-panel" data-target="assistant-section">
+          <div class="feature-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3>Mitigation Assistant</h3>
+          <p>Get answers to sustainability questions and request custom guides regarding residential heat pumps, electric cars, and offsets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CARBON ESTIMATOR WIZARD -->
+    <section id="estimator-section" class="section-view">
+      <div class="estimator-container">
+        
+        <!-- Left Side: Wizard Questions Panel -->
+        <div class="estimator-card glass-panel">
+          <div class="estimator-header">
+            <h2 id="estimator-title-step">Step 1 of 3: Transportation</h2>
+            <div class="estimator-progress-bar-container">
+              <div class="estimator-progress" id="estimator-progress-bar"></div>
+            </div>
+          </div>
+
+          <!-- Wizard Form Container -->
+          <div class="wizard-body">
+            
+            <!-- Step 1: Transport -->
+            <div class="step-container active" id="step-1">
+              <h3 class="step-question">How do you commute to work or travel weekly?</h3>
+              <div class="input-group">
+                <div class="slider-labels">
+                  <span>Weekly Distance Commuted</span>
+                  <span id="commute-value-txt">20 miles</span>
+                </div>
+                <input type="range" id="input-commute-dist" min="0" max="250" value="20">
+              </div>
+              <div class="input-group">
+                <span style="font-size: 0.95rem; font-weight: 500; color: var(--earth-beige-muted); margin-bottom: 8px;">Primary vehicle type:</span>
+                <div class="radio-options">
+                  <div class="radio-card selected" data-value="gas" onclick="selectRadio(this, 'transport-type')">
+                    <input type="radio" name="transport-type" value="gas" checked>
+                    <div class="radio-details">
+                      <h4>Combustion Vehicle</h4>
+                      <p>Standard gas/diesel engine</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="ev" onclick="selectRadio(this, 'transport-type')">
+                    <input type="radio" name="transport-type" value="ev">
+                    <div class="radio-details">
+                      <h4>Electric Vehicle (EV)</h4>
+                      <p>Pure electric or plug-in hybrid</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="public" onclick="selectRadio(this, 'transport-type')">
+                    <input type="radio" name="transport-type" value="public">
+                    <div class="radio-details">
+                      <h4>Public Transit</h4>
+                      <p>Bus, metro, regional commuter rail</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="active" onclick="selectRadio(this, 'transport-type')">
+                    <input type="radio" name="transport-type" value="active">
+                    <div class="radio-details">
+                      <h4>Active Transit</h4>
+                      <p>Walking, biking, e-scooter</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Household grid energy -->
+            <div class="step-container" id="step-2">
+              <h3 class="step-question">Tell us about your household footprint parameters.</h3>
+              <div class="input-group">
+                <div class="slider-labels">
+                  <span>Home Size (Approximate)</span>
+                  <span id="homesize-value-txt">1,200 sq ft</span>
+                </div>
+                <input type="range" id="input-homesize" min="400" max="4000" step="100" value="1200">
+              </div>
+              <div class="input-group">
+                <span style="font-size: 0.95rem; font-weight: 500; color: var(--earth-beige-muted); margin-bottom: 8px;">Main source of electricity:</span>
+                <div class="radio-options">
+                  <div class="radio-card selected" data-value="coal" onclick="selectRadio(this, 'energy-type')">
+                    <input type="radio" name="energy-type" value="coal" checked>
+                    <div class="radio-details">
+                      <h4>Standard Grid</h4>
+                      <p>Heavy reliance on coal & gas</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="green-grid" onclick="selectRadio(this, 'energy-type')">
+                    <input type="radio" name="energy-type" value="green-grid">
+                    <div class="radio-details">
+                      <h4>Mixed Green</h4>
+                      <p>Grid with moderate wind/solar share</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="solar" onclick="selectRadio(this, 'energy-type')">
+                    <input type="radio" name="energy-type" value="solar">
+                    <div class="radio-details">
+                      <h4>100% Clean / Rooftop</h4>
+                      <p>Dedicated solar or renewable program</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="nuclear" onclick="selectRadio(this, 'energy-type')">
+                    <input type="radio" name="energy-type" value="nuclear">
+                    <div class="radio-details">
+                      <h4>Clean Base Load</h4>
+                      <p>High nuclear or hydro electric ratio</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Diet & Purchases -->
+            <div class="step-container" id="step-3">
+              <h3 class="step-question">How does your food consumption look?</h3>
+              <div class="input-group">
+                <div class="slider-labels">
+                  <span>Monthly Shopping Volume (New items)</span>
+                  <span id="shopping-value-txt">Moderate (Normal clothing & electronics)</span>
+                </div>
+                <input type="range" id="input-shopping" min="1" max="5" value="3">
+              </div>
+              <div class="input-group">
+                <span style="font-size: 0.95rem; font-weight: 500; color: var(--earth-beige-muted); margin-bottom: 8px;">Dietary pattern:</span>
+                <div class="radio-options">
+                  <div class="radio-card selected" data-value="omnivore" onclick="selectRadio(this, 'diet-type')">
+                    <input type="radio" name="diet-type" value="omnivore" checked>
+                    <div class="radio-details">
+                      <h4>Omnivore</h4>
+                      <p>Regular meat, poultry, dairy</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="low-carbon" onclick="selectRadio(this, 'diet-type')">
+                    <input type="radio" name="diet-type" value="low-carbon">
+                    <div class="radio-details">
+                      <h4>Red Meat Reduction</h4>
+                      <p>Focus on poultry, fish, greens</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="vegetarian" onclick="selectRadio(this, 'diet-type')">
+                    <input type="radio" name="diet-type" value="vegetarian">
+                    <div class="radio-details">
+                      <h4>Vegetarian</h4>
+                      <p>No meat, regular dairy and eggs</p>
+                    </div>
+                  </div>
+                  <div class="radio-card" data-value="vegan" onclick="selectRadio(this, 'diet-type')">
+                    <input type="radio" name="diet-type" value="vegan">
+                    <div class="radio-details">
+                      <h4>Plant-Based (Vegan)</h4>
+                      <p>100% organic, zero animal products</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Wizard Navigation Buttons -->
+          <div class="estimator-actions">
+            <button class="btn btn-secondary" id="btn-wizard-prev" disabled>Back</button>
+            <button class="btn btn-primary" id="btn-wizard-next">Next Step</button>
+          </div>
+        </div>
+
+        <!-- Right Side: Real-time Live Calculations Panel -->
+        <div class="estimator-sidebar">
+          
+          <div class="estimator-result-card glass-panel">
+            <h3>ESTIMATED EMISSIONS</h3>
+            <div class="carbon-total">
+              <span id="calculated-co2-val">4.8</span>
+              <span>Metric Tons CO₂/yr</span>
+            </div>
+            <div class="carbon-verdict" id="calculated-verdict">Moderate Footprint (US Average: 14.4t)</div>
+
+            <!-- Dynamic SVGs breakdown chart -->
+            <div class="chart-container">
+              <svg class="pie-chart" viewBox="0 0 100 100">
+                <circle class="pie-slice slice-transport" cx="50" cy="50" r="35" stroke-dasharray="0 220" stroke-dashoffset="0"></circle>
+                <circle class="pie-slice slice-energy" cx="50" cy="50" r="35" stroke-dasharray="0 220" stroke-dashoffset="0"></circle>
+                <circle class="pie-slice slice-diet" cx="50" cy="50" r="35" stroke-dasharray="0 220" stroke-dashoffset="0"></circle>
+                <circle class="pie-slice slice-shopping" cx="50" cy="50" r="35" stroke-dasharray="0 220" stroke-dashoffset="0"></circle>
+              </svg>
+              <div class="chart-center-text">
+                <span class="title">Tons/Yr</span>
+                <span class="val" id="chart-center-val">4.8</span>
+              </div>
+            </div>
+
+            <!-- Chart Legends -->
+            <div class="chart-legend">
+              <div class="legend-item">
+                <span class="legend-dot transport"></span>
+                <span>Transport (<span id="pct-transport">0%</span>)</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot energy"></span>
+                <span>Energy Grid (<span id="pct-energy">0%</span>)</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot diet"></span>
+                <span>Dietary (<span id="pct-diet">0%</span>)</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot shopping"></span>
+                <span>Lifestyle (<span id="pct-shopping">0%</span>)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic recommendation list -->
+          <div class="ai-recommendation-panel glass-panel">
+            <h4>
+              <!-- Lightbulb icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A5 5 0 0 0 8 8c0 1 .7 1.7 1.5 2.5.7.7 1.3 1.5 1.5 2.5"/>
+                <path d="M9 18h6M10 22h4"/>
+              </svg>
+              AI Reduction Recommendations
+            </h4>
+            <div class="rec-list" id="ai-recs-container">
+              <div class="rec-item">
+                <span class="rec-item-bullet">•</span>
+                <p>Increase public transit ratio to reduce fossil fuel emissions by 40%.</p>
+              </div>
+              <div class="rec-item">
+                <span class="rec-item-bullet">•</span>
+                <p>Transition to clean solar provider to cut home energy impacts by 75%.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: CARBON HUB / DASHBOARD -->
+    <section id="dashboard-section" class="section-view">
+      
+      <!-- Stats Summary cards -->
+      <div class="dashboard-grid">
+        <div class="dashboard-stats-card glass-panel">
+          <h4>ANNUAL FOOTPRINT</h4>
+          <div class="stats-hero-val"><span id="dash-score-val">4.8</span> <span>tons CO₂e</span></div>
+          <div class="stats-trend down">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/>
+              <polyline points="17 18 23 18 23 12"/>
+            </svg>
+            12% lower than national benchmark
+          </div>
+        </div>
+
+        <div class="dashboard-stats-card glass-panel">
+          <h4>VERDE LEVEL PROGRESS</h4>
+          <div class="stats-hero-val" id="dash-xp-display">LVL 2 <span>(450 XP)</span></div>
+          <div class="level-meter-container">
+            <div class="level-meter" id="dash-xp-progress"></div>
+          </div>
+        </div>
+
+        <div class="dashboard-stats-card glass-panel">
+          <h4>AI REVENUE OFFSET CONTRIBUTION</h4>
+          <div class="stats-hero-val" id="dash-offset-credits">$14.50 <span>USD</span></div>
+          <div class="stats-trend" style="color: var(--sage-light)">
+            Equivalent to planting 1.5 trees per month
+          </div>
+        </div>
+      </div>
+
+      <!-- Graph & Interactive Checklist section -->
+      <div class="dashboard-large-view">
+        
+        <!-- Live carbon projection line graph -->
+        <div class="dashboard-chart-card glass-panel">
+          <div class="chart-header">
+            <h3>12-Month Emission Projection</h3>
+            <span style="font-size: 0.85rem; color: var(--earth-beige-muted);">Model: AI mitigation vs Baseline</span>
+          </div>
+          <div class="chart-canvas-wrapper">
+            <!-- Custom HTML5 Canvas for drawing the trend lines -->
+            <canvas id="projection-chart" width="700" height="280"></canvas>
+          </div>
+        </div>
+
+        <!-- Checklist of daily tasks (XP updates dynamically) -->
+        <div class="dashboard-tasks-card glass-panel">
+          <h3>Daily Actions Checklist</h3>
+          <p style="font-size: 0.85rem; margin-top: 5px;">Commit to daily eco-habits to earn XP and drop carbon estimates.</p>
+          
+          <div class="tasks-list">
+            
+            <div class="task-item" data-xp="100" data-carbon="0.05" id="task-meatless">
+              <label class="task-checkbox-side">
+                <input type="checkbox" onchange="toggleDashboardTask(this, 'task-meatless')">
+                <span>Meatless Meals Today</span>
+              </label>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <span class="task-xp-badge">+100 XP</span>
+              </div>
+            </div>
+
+            <div class="task-item" data-xp="150" data-carbon="0.12" id="task-commute">
+              <label class="task-checkbox-side">
+                <input type="checkbox" onchange="toggleDashboardTask(this, 'task-commute')">
+                <span>Low-Emission Commute</span>
+              </label>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <span class="task-xp-badge">+150 XP</span>
+              </div>
+            </div>
+
+            <div class="task-item" data-xp="80" data-carbon="0.03" id="task-laundry">
+              <label class="task-checkbox-side">
+                <input type="checkbox" onchange="toggleDashboardTask(this, 'task-laundry')">
+                <span>Cold Water Laundry Wash</span>
+              </label>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <span class="task-xp-badge">+80 XP</span>
+              </div>
+            </div>
+
+            <div class="task-item" data-xp="120" data-carbon="0.08" id="task-standby">
+              <label class="task-checkbox-side">
+                <input type="checkbox" onchange="toggleDashboardTask(this, 'task-standby')">
+                <span>Shut off Standby Electronics</span>
+              </label>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <span class="task-xp-badge">+120 XP</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: AI CLIMATE TWIN DASHBOARD -->
+    <section id="climatetwin-section" class="section-view">
+      <div class="hero-content animate-fade-in-up" style="gap: 12px; margin-bottom: 40px; text-align: center; align-items: center;">
+        <div class="badge-tag" style="align-self: center;">
+          <span class="badge-dot" style="background: var(--gold); box-shadow: 0 0 10px var(--gold);"></span>
+          PREMIUM FEATURE ACTIVE
+        </div>
+        <h1 style="font-size: 3rem; margin-top: 10px;">Your AI Climate Twin</h1>
+        <p style="max-width: 650px; font-size: 1.1rem; text-align: center;">
+          A real-time environmental digital profile simulated by analyzing your energy grid dependency, mobility models, dietary footprints, and active micro-tasks.
+        </p>
+      </div>
+
+      <div class="estimator-container">
+        
+        <!-- Left Column: Twin Visualization & Lifestyle Score -->
+        <div class="estimator-sidebar" style="gap: 35px;">
+          <!-- 1. Holographic Avatar Panel -->
+          <div class="estimator-result-card glass-panel" style="padding: 40px; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center;">
+            <h3 style="letter-spacing: 0.15em; font-size: 1.1rem; text-transform: uppercase;">DIGITAL LIFE-MODEL</h3>
+            
+            <!-- Custom dynamic SVG Hologram -->
+            <div class="chart-container" style="margin: 40px 0; display: flex; justify-content: center; align-items: center;">
+              <div class="hologram-wrapper">
+                <svg id="twin-hologram-svg" viewBox="0 0 100 100" class="twin-hologram pulse-emerald">
+                  <!-- Outer glowing orbit lines -->
+                  <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.15" stroke-dasharray="10 5" />
+                  <circle cx="50" cy="50" r="38" stroke="currentColor" stroke-width="1" fill="none" opacity="0.25" />
+                  
+                  <!-- Abstract Humanoid Leaf Silhouette -->
+                  <path d="M50 15 C62 30 68 50 68 65 C68 75 60 83 50 83 C40 83 32 75 32 65 C32 50 38 30 50 15 Z" fill="none" stroke="currentColor" stroke-width="2" />
+                  <!-- Veins inside avatar -->
+                  <path d="M50 83 L50 25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M50 70 Q58 64 64 60" stroke="currentColor" stroke-width="1" fill="none" />
+                  <path d="M50 60 Q42 54 36 50" stroke="currentColor" stroke-width="1" fill="none" />
+                  <path d="M50 50 Q56 44 62 40" stroke="currentColor" stroke-width="1" fill="none" />
+                  <path d="M50 40 Q44 34 38 30" stroke="currentColor" stroke-width="1" fill="none" />
+                  
+                  <!-- Orbiting particle indicators -->
+                  <circle cx="20" cy="35" r="2" fill="currentColor" class="particle-slow" />
+                  <circle cx="80" cy="65" r="1.5" fill="currentColor" class="particle-fast" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="carbon-verdict" id="twin-stature-verdict" style="background: rgba(16, 185, 129, 0.08); border-color: var(--emerald); color: var(--emerald);">
+              Eco-Stature: High Alignment
+            </div>
+            
+            <div style="display: flex; justify-content: space-around; width: 100%; margin-top: 30px; border-top: 1px solid rgba(16, 185, 129, 0.1); padding-top: 25px;">
+              <div>
+                <span style="font-size: 0.8rem; color: var(--earth-beige-muted); text-transform: uppercase;">Sim Integrity</span>
+                <h4 style="font-size: 1.25rem; font-family: var(--font-body); font-weight: 700; margin-top: 4px; color: var(--emerald);">99.4%</h4>
+              </div>
+              <div style="border-left: 1px solid rgba(16, 185, 129, 0.1); padding-left: 30px;">
+                <span style="font-size: 0.8rem; color: var(--earth-beige-muted); text-transform: uppercase;">Sync Status</span>
+                <h4 style="font-size: 1.25rem; font-family: var(--font-body); font-weight: 700; margin-top: 4px; color: var(--gold);">Calibrated</h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Twin Score Indicator Panel -->
+          <div class="dashboard-stats-card glass-panel" style="padding: 35px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;">
+            <h4 style="letter-spacing: 0.05em; font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--white); margin: 0;">Twin Alignment Score</h4>
+            
+            <!-- Upgraded Score Circular Dial meter -->
+            <div style="position: relative; width: 140px; height: 140px; display: flex; align-items: center; justify-content: center;">
+              <svg viewBox="0 0 36 36" style="width: 100%; height: 100%; transform: rotate(-90deg);">
+                <path class="score-circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="rgba(16, 185, 129, 0.05)" stroke-width="3.5" />
+                <path id="twin-circle-progress" class="score-circle-fill" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="var(--emerald)" stroke-width="3.5" stroke-dasharray="85, 100" stroke-linecap="round" style="transition: stroke-dasharray 0.6s cubic-bezier(0.16, 1, 0.3, 1);" />
+              </svg>
+              <div style="position: absolute; display: flex; flex-direction: column; align-items: center;">
+                <span id="twin-alignment-score-txt" style="font-size: 2.2rem; font-weight: 800; font-family: var(--font-heading); color: var(--white);">85</span>
+                <span style="font-size: 0.75rem; color: var(--earth-beige-muted); text-transform: uppercase; letter-spacing: 0.05em;">Index</span>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; line-height: 1.4; max-width: 250px; text-align: center;">Evaluates overall carbon footprint levels relative to standard climate targets.</p>
+          </div>
+
+          <!-- 3. Future Lifetime Predictions Card -->
+          <div class="ai-recommendation-panel glass-panel" style="padding: 35px;">
+            <h4 style="color: var(--white); font-size: 1.15rem; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+              <!-- Timeline/Clock icon -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--gold);">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              Future Tonnage Projections
+            </h4>
+            <p style="font-size: 0.9rem; line-height: 1.5; margin-bottom: 20px;">AI prediction of cumulative emissions over age milestones based on active traits:</p>
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+              <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(16, 185, 129, 0.08); padding-bottom: 12px;">
+                <span style="font-size: 0.95rem; font-weight: 500;">Cumulative (10 Yrs)</span>
+                <span id="twin-predict-10yr" style="font-weight: 700; font-family: var(--font-heading); color: var(--emerald);">48.0 t CO₂e</span>
+              </div>
+              <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(16, 185, 129, 0.08); padding-bottom: 12px;">
+                <span style="font-size: 0.95rem; font-weight: 500;">Age 50 Milestone</span>
+                <span id="twin-predict-age50" style="font-weight: 700; font-family: var(--font-heading); color: var(--gold);">144.0 t CO₂e</span>
+              </div>
+              <div style="display: flex; align-items: center; justify-content: space-between;">
+                <span style="font-size: 0.95rem; font-weight: 500;">Age 75 Milestone</span>
+                <span id="twin-predict-age75" style="font-weight: 700; font-family: var(--font-heading); color: var(--gold);">264.0 t CO₂e</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Sub-Twin Environmental Profiles -->
+        <div class="estimator-card glass-panel" style="justify-content: flex-start; gap: 30px; padding: 45px;">
+          <h2 style="font-size: 1.6rem; border-bottom: 1px solid rgba(16, 185, 129, 0.15); padding-bottom: 20px; margin-bottom: 10px; display: flex; align-items: center; gap: 12px;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--gold);">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            Sub-Twin Signatures
+          </h2>
+
+          <!-- Sub-Twin 1: Transport -->
+          <div style="display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid rgba(16, 185, 129, 0.06); padding-bottom: 24px;">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <h4 style="font-size: 1.15rem; color: var(--white); display: flex; align-items: center; gap: 8px;">
+                <!-- Truck/car icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--emerald);">
+                  <rect x="1" y="3" width="15" height="13"></rect>
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                  <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                  <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+                Transport Profile
+              </h4>
+              <span id="twin-transport-sign" style="font-size: 0.85rem; font-weight: 600; color: var(--gold); border: 1px solid rgba(223, 186, 107, 0.3); padding: 4px 10px; border-radius: 20px; background: rgba(223, 186, 107, 0.05);">Low Carbon EV</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--earth-beige-muted);">
+              <span>Commute Factor: <strong id="twin-transport-commute" style="color: var(--white);">20 mi/wk</strong></span>
+              <span>Footprint Contribution: <strong id="twin-transport-val" style="color: var(--white);">0.4 t/yr</strong></span>
+            </div>
+            <div class="level-meter-container" style="margin-top: 4px; height: 6px;">
+              <div class="level-meter" id="twin-transport-progress" style="width: 85%;"></div>
+            </div>
+          </div>
+
+          <!-- Sub-Twin 2: Energy -->
+          <div style="display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid rgba(16, 185, 129, 0.06); padding-bottom: 24px;">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <h4 style="font-size: 1.15rem; color: var(--white); display: flex; align-items: center; gap: 8px;">
+                <!-- Lightning icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--emerald);">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+                Energy Grid Profile
+              </h4>
+              <span id="twin-energy-sign" style="font-size: 0.85rem; font-weight: 600; color: var(--emerald-hover); border: 1px solid rgba(16, 185, 129, 0.3); padding: 4px 10px; border-radius: 20px; background: rgba(16, 185, 129, 0.05);">Mixed Solar</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--earth-beige-muted);">
+              <span>Home Area: <strong id="twin-energy-size" style="color: var(--white);">1,200 sq ft</strong></span>
+              <span>Footprint Contribution: <strong id="twin-energy-val" style="color: var(--white);">1.3 t/yr</strong></span>
+            </div>
+            <div class="level-meter-container" style="margin-top: 4px; height: 6px;">
+              <div class="level-meter" id="twin-energy-progress" style="width: 70%; background: linear-gradient(90deg, var(--forest-light), var(--emerald));"></div>
+            </div>
+          </div>
+
+          <!-- Sub-Twin 3: Diet & Purchases -->
+          <div style="display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid rgba(16, 185, 129, 0.06); padding-bottom: 24px;">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <h4 style="font-size: 1.15rem; color: var(--white); display: flex; align-items: center; gap: 8px;">
+                <!-- Leaf icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--emerald);">
+                  <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path>
+                  <path d="M12 2V22"></path>
+                  <path d="M12 12C12 12 16 8 18 8"></path>
+                  <path d="M12 16C12 16 8 12 6 12"></path>
+                </svg>
+                Diet & Consumption Profile
+              </h4>
+              <span id="twin-diet-sign" style="font-size: 0.85rem; font-weight: 600; color: var(--gold); border: 1px solid rgba(223, 186, 107, 0.3); padding: 4px 10px; border-radius: 20px; background: rgba(223, 186, 107, 0.05);">Low-Beef Vegetarian</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--earth-beige-muted);">
+              <span>Diet Selection: <strong id="twin-diet-name" style="color: var(--white);">Vegetarian</strong></span>
+              <span>Footprint Contribution: <strong id="twin-diet-val" style="color: var(--white);">1.1 t/yr</strong></span>
+            </div>
+            <div class="level-meter-container" style="margin-top: 4px; height: 6px;">
+              <div class="level-meter" id="twin-diet-progress" style="width: 60%;"></div>
+            </div>
+          </div>
+
+          <!-- Sub-Twin 4: Lifestyle Habits -->
+          <div style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 10px;">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <h4 style="font-size: 1.15rem; color: var(--white); display: flex; align-items: center; gap: 8px;">
+                <!-- Tag/Activity icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--emerald);">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+                Lifestyle Score Detail
+              </h4>
+              <span id="twin-life-sign" style="font-size: 0.85rem; font-weight: 600; color: var(--emerald-hover); border: 1px solid rgba(16, 185, 129, 0.3); padding: 4px 10px; border-radius: 20px; background: rgba(16, 185, 129, 0.05);">Eco Activist</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--earth-beige-muted);">
+              <span>Shopping Index: <strong id="twin-shopping-vol" style="color: var(--white);">Moderate</strong></span>
+              <span>Footprint Contribution: <strong id="twin-shopping-val" style="color: var(--white);">1.3 t/yr</strong></span>
+            </div>
+            <div class="level-meter-container" style="margin-top: 4px; height: 6px;">
+              <div class="level-meter" id="twin-shopping-progress" style="width: 75%; background: linear-gradient(90deg, var(--forest-light), var(--emerald));"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: AI SUSTAINABILITY CHAT ASSISTANT -->
+    <section id="assistant-section" class="section-view">
+      <div class="assistant-layout">
+        
+        <!-- Sage Info Panel -->
+        <div class="assistant-info">
+          <h2>EcoAdvisor AI Engine</h2>
+          <p>
+            Meet Sage, your automated sustainability assistant. Designed to query complex lifecycle assessment datasets, residential utility coefficients, and regional carbon offset schemes.
+          </p>
+
+          <div class="sages-panel glass-panel">
+            <div class="sage-profile">
+              <div class="sage-avatar">
+                <div class="sage-avatar-inner">
+                  <!-- Bot SVG -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                    <path d="M12 2v2M8 5h8M12 5v6"/>
+                  </svg>
+                </div>
+                <div class="sage-status-dot"></div>
+              </div>
+              <div class="sage-bio">
+                <h4>Sage AI</h4>
+                <p>VerdeAI Carbon Mitigator Agent</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Chat Interface -->
+        <div class="assistant-chat-card glass-panel">
+          <div class="chat-header-bar">
+            <div class="chat-status-active">
+              <span></span>
+              Active Now (v4.0 Core)
+            </div>
+            <span style="font-size: 0.8rem; color: var(--sage-light); font-weight: 500;">SECURE SSL ECO-CORE</span>
+          </div>
+
+          <!-- Chat logs container -->
+          <div class="chat-body-scroller" id="chat-scroller">
+            <div class="message-bubble incoming">
+              Hello! I'm Sage, your AI sustainability assistant. I can help calculate carbon savings for home upgrades, EV transitions, or diet swaps. Ask me anything!
+            </div>
+          </div>
+
+          <!-- Typing indicators / Preset actions -->
+          <div class="chat-footer-area">
+            
+            <div class="chat-chips-scroller">
+              <div class="chat-chip" onclick="sendQuickPrompt('How do I reduce commute emissions?')">How do I reduce commute emissions?</div>
+              <div class="chat-chip" onclick="sendQuickPrompt('Are residential solar panels worth it?')">Are residential solar panels worth it?</div>
+              <div class="chat-chip" onclick="sendQuickPrompt('What is a carbon offset badge?')">What is a carbon offset badge?</div>
+              <div class="chat-chip" onclick="sendQuickPrompt('How does meat impact carbon score?')">How does meat impact carbon score?</div>
+            </div>
+
+            <!-- Free form text input -->
+            <form id="chat-input-form" onsubmit="event.preventDefault(); handleSendText();" class="chat-input-wrapper">
+              <input type="text" id="chat-text-field" placeholder="Ask Sage about heat pumps, grid emissions, green diets..." class="chat-input-box" autocomplete="off">
+              <button type="submit" class="chat-send-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand-side">
+        <a href="#" class="brand">
+          <div class="brand-logo">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17 8C8 10 4 19 4 19S8 16 12 15C16 14 20 12 20 8C20 4 17 3 17 3S16 6 17 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M4 19L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="brand-text">Verde<span>AI</span></div>
+        </a>
+        <p>Providing state-of-the-art climate intelligence and habit analysis models for carbon footprint mitigation.</p>
+        
+        <div class="footer-newsletter">
+          <h4>Stay Climate-Informed</h4>
+          <p>Join 12,000+ sustainability engineers getting weekly insights.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="name@domain.com" class="newsletter-input">
+            <button class="newsletter-btn">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Platform</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="#" data-target="estimator-section">Footprint Estimator</a></li>
+          <li class="footer-link"><a href="#" data-target="dashboard-section">Personal Hub</a></li>
+          <li class="footer-link"><a href="#" data-target="climatetwin-section">AI Climate Twin</a></li>
+          <li class="footer-link"><a href="#" data-target="assistant-section">EcoAdvisor Bot</a></li>
+          <li class="footer-link"><a href="#">API Integrations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Intelligence</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="#">Habit Models</a></li>
+          <li class="footer-link"><a href="#">Grid Coefficients</a></li>
+          <li class="footer-link"><a href="#">Partnerships</a></li>
+          <li class="footer-link"><a href="#">Whitepaper</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="#">About Us</a></li>
+          <li class="footer-link"><a href="#">Research Lab</a></li>
+          <li class="footer-link"><a href="#">ESG Audits</a></li>
+          <li class="footer-link"><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 VerdeAI Technologies Inc. All rights reserved.</div>
+      <ul class="footer-bottom-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Security Core</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
